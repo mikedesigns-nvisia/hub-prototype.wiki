@@ -3,7 +3,7 @@ Welcome to the hub-prototype wiki!
 ## Core Architecture Design
 The system operates as a distributed widget ecosystem, delivering role-specific information through independently managed microapps. Each widget functions as a self-contained unit, utilizing Electron for desktop deployment and Capacitor for mobile platforms, while maintaining consistent data delivery through Snowflake's Native App framework.
 
-Current Status: **_Prototype_**
+Current Status: **_Vertical Slice Prototype_**
 
 ✅ Implemented:
 
