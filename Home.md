@@ -26,7 +26,8 @@ Data Layer:
 
 * Change Data Capture
 
-* Real-time Updates:
+
+Real-time Updates:
 
 * WebSocket connections
 
