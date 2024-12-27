@@ -3,7 +3,7 @@ Welcome to the hub-prototype wiki!
 ## Core Architecture Design
 The system operates as a distributed widget ecosystem, delivering role-specific information through independently managed microapps. Each widget functions as a self-contained unit, utilizing Electron for desktop deployment and Capacitor for mobile platforms, while maintaining consistent data delivery through Snowflake's Native App framework.
 
-Current Status:
+Current Status: **_Prototype_**
 
 ✅ Implemented:
 
@@ -12,45 +12,6 @@ Current Status:
 * Initial Electron app structure
 
 * Basic UI components
-
-* GitHub Actions setup
-
-
-🚧 In Progress/Needed:
-
-Data Layer:
-
-* Snowflake API integration
-
-* Redis caching
-
-* Change Data Capture
-
-
-Real-time Updates:
-
-* WebSocket connections
-
-* Event Bus implementation
-
-* Stream processing
-
-Performance:
-
-* Materialized Views
-
-* Data pagination
-
-* Query optimization
-
-
-Security:
-
-* Authentication
-
-* Role-based access
-
-* API security
 
 ## Implementation Strategy
 The deployment follows a three-phase approach:
